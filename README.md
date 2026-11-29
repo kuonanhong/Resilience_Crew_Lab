@@ -67,9 +67,8 @@ Resilience Crew Lab v3 is a public, **non-combat** teamwork training site. Appre
 
 [開啟教材與應用](learning/index.html)：33 項原始教材與補充工具、三份材料下載包、依截圖 65 → 59 排序的七個開源來源、六組實作、Drone Map 官方功能導讀、學習紀錄匯出與測繪估算器。首頁與教練可開啟教材，教練依同一份目錄檢索摘要並列出引用。
 
-- 課程教材：15 份文件重新打包，移除與獨立模擬器重複的巢狀 ZIP；文件原始內容保留。
+- 課程教材與翱祥模擬器 v2：下載已於 2026-11-29 下架，取得授權前不在網站提供，請向授課單位索取。 The Aoxiang simulator v2 and the course materials are no longer offered for download here until the course provider agrees; please ask the course provider.
 - 木製組裝無人機：15 張原始照片及原始 ZIP。
-- 翱祥模擬器 v2：完整原始 Windows ZIP，完整解壓後使用 `Drone.exe`；不在瀏覽器執行。
 - 補充資料：兩份原始 HTML 與 4D 做法及資料來源 PDF。
 - [catalog.json](learning/catalog.json) 記錄教材、主題、練習、官方服務與引用；[materials-manifest.json](learning/materials-manifest.json) 提供檔案來源與 SHA-256。
 
