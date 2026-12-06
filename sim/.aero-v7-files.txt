@@ -300,6 +300,7 @@ data/tours/tw-379000000a_000189.json
 data/tours/tw-382000000a_109751.json
 data/tours/tw-382000000a_109990.json
 data/tours/tw-a15010100h_000041.json
+data/tours/tw-x-dalongtian-park.json
 data/tours/tw-x-green-island.json
 data/tours/tw-x-kenting-national-park.json
 data/tours/tw-x-kinmen.json
