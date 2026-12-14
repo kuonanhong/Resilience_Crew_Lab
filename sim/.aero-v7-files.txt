@@ -307,10 +307,12 @@ data/tours/tw-397000000a_000586.json
 data/tours/tw-397000000a_000625.json
 data/tours/tw-397000000a_000637.json
 data/tours/tw-a15010100h_000041.json
+data/tours/tw-x-agongdian.json
 data/tours/tw-x-baolai.json
 data/tours/tw-x-beidawu.json
 data/tours/tw-x-chengcing-lake.json
 data/tours/tw-x-dalongtian-park.json
+data/tours/tw-x-gangshan.json
 data/tours/tw-x-green-island.json
 data/tours/tw-x-guanyin-dashe.json
 data/tours/tw-x-guoling-park.json
@@ -368,6 +370,7 @@ data/tours/unesco-609.json
 data/tours/unesco-637.json
 data/tours/unesco-64.json
 data/tours/unesco-640.json
+data/tours/unesco-662.json
 data/tours/unesco-672.json
 data/tours/unesco-715.json
 data/tours/unesco-734.json
