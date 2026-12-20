@@ -298,6 +298,7 @@ data/tours/listing-qingpu.json
 data/tours/listing-taichung-7th.json
 data/tours/listing-taichung14.json
 data/tours/listing-xiaokuaixi.json
+data/tours/listing-xinban.json
 data/tours/listing-xinyi.json
 data/tours/listing-zhubei-hsr.json
 data/tours/media.json
@@ -350,7 +351,9 @@ data/tours/tw-x-linyuan.json
 data/tours/tw-x-lujhu.json
 data/tours/tw-x-maolin.json
 data/tours/tw-x-mengli-forest-park.json
+data/tours/tw-x-mituo.json
 data/tours/tw-x-moon-world.json
+data/tours/tw-x-mudan-reservoir.json
 data/tours/tw-x-nanheng-taoyuan.json
 data/tours/tw-x-nanhua-dam.json
 data/tours/tw-x-niaosong.json
@@ -367,6 +370,7 @@ data/tours/tw-x-renwu.json
 data/tours/tw-x-shanlin.json
 data/tours/tw-x-shoushan.json
 data/tours/tw-x-sizihwan-hamasen.json
+data/tours/tw-x-south-link-rail.json
 data/tours/tw-x-suantou-eco-park.json
 data/tours/tw-x-tengzhi.json
 data/tours/tw-x-wushantou-dam.json
@@ -376,14 +380,17 @@ data/tours/tw-x-xiaoliuqiu.json
 data/tours/tw-x-xinxing.json
 data/tours/tw-x-yanchao-mud-volcano.json
 data/tours/tw-x-yellow-butterfly-valley.json
+data/tours/tw-x-yongan.json
 data/tours/tw-x-yushan-national-park.json
 data/tours/tw-x-zengwen-dam.json
+data/tours/tw-x-ziguan.json
 data/tours/unesco-1.json
 data/tours/unesco-1007.json
 data/tours/unesco-1012.json
 data/tours/unesco-1037.json
 data/tours/unesco-1066.json
 data/tours/unesco-1083.json
+data/tours/unesco-1110.json
 data/tours/unesco-1111.json
 data/tours/unesco-1152.json
 data/tours/unesco-1193.json
