@@ -4,6 +4,26 @@
 
 公開、非作戰的協作教育網站：學徒以分工（操作者、導航員、觀察員、協調員）在**真實地點**練習觀察、巡檢、運送、環境記錄與資訊安全桌上演練。v3 把 v2 的訓練中心外殼和 AERO v6 的寫實地景引擎合在一起：真實地形、衛星影像、OpenStreetMap 建物與道路、真實天氣與太陽／月亮位置，左右手控制鍵在畫面正下方。手機、平板、筆電、桌機（Windows／macOS／Linux／Android／iOS／iPadOS）都能用。
 
+## 飛行研究室 · Flight research lab
+
+[地形探索](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=explore&lang=zh) · [飛控晶片](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=control&lang=zh) · [電池續航](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=energy&lang=zh) · [English lab](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=explore&lang=en)
+
+在同一頁切換三個實驗。探索航線依照相機參數規劃，橫向誤差帶取自滾轉估測誤差，回放截止時間取自電池模型。切換中英文介面後仍可獨立選擇中文或英文口白。語音使用瀏覽器可用的合成語音，缺少語音時提供逐句字幕及雙語講稿。
+
+1. [運算負載實驗](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=control&hz=2000&work=100&chip=f405&lang=zh)固定每次 10 萬個時脈週期及每秒 2,000 次請求，觀察漏取樣率。換另一款晶片，再比較安定時間與均方根誤差。
+2. [航測與低壓截止](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=explore&pattern=grid&packKg=1.5&lang=zh)先固定對照組，再將電池改為 [0.4 kg](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=explore&pattern=grid&packKg=0.4&lang=zh)。預設鋰離子情境的覆蓋率從 100% 降到約 65.5%。觀察負載電壓與剩餘電量的差異。
+3. [交叉航線](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=explore&pattern=cross&lang=zh)比較相同質量的三種電池組。155、205、340 Wh/kg 為假設值。原廠電芯比能量不直接代表整組電池性能。
+4. 在地形或電池實驗執行 100 組蒙地卡羅情境，以固定種子抽樣風速、氣溫及酬載，觀察可用時間第 10、50、90 百分位數及達標組數。這是條件式敏感度分析，不能推算實機成功率。
+5. 點選下方比較表中的條件可重新計算。對照組留在本機。分享連結帶有輸入參數，CSV 提供取樣資料或曝光清單，JSON 包含配置、時間序列、比較表與雙語講稿。資料來源及模型假設可在研究室下方展開。
+
+Use the three tabs to explore survey coverage, processor load and battery endurance. Select a narration language independently of the interface. Speech uses the browser's available voices with timed captions as fallback. Pin a baseline and change one variable at a time. For an uncertainty study, run 100 reproducible weather and payload scenarios. The resulting fractions are conditional on assumed distributions. Export the run as CSV or JSON, or share the input settings with a link. The [low-voltage example](https://kuonanhong.github.io/Resilience_Crew_Lab/research/index.html?lab=explore&pattern=grid&packKg=0.4&lang=en) demonstrates why a mission can end before charge reaches 20%.
+
+本研究室採虛構地形、單軸控制模型及等速平飛的能源估算。沒有執行飛控韌體或連接實機。請勿以結果作實機決策。
+
+The terrain is synthetic. The roll model is single-axis and energy assumes steady level flight. No flight firmware or physical hardware is involved. The estimates are for education only.
+
+Run the tests with `node --test research/*.test.mjs` from the repository root. Serve the repository root over HTTP to open `research/index.html`.
+
 ## FPV 飛行訓練場
 
 [進入救災演練](https://kuonanhong.github.io/Resilience_Crew_Lab/fpv/index.html?mode=rescue) · [基礎訓練](https://kuonanhong.github.io/Resilience_Crew_Lab/fpv/index.html?mode=training) · [教室連線說明](fpv/classroom.md)
