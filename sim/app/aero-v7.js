@@ -155,8 +155,6 @@ async function setLang(lang) {
   if (globalThis.AERO_CREW) { const ce = await loadCrewDict('en'), cl = lang === 'en' ? ce : await loadCrewDict(lang); for (const [k, v] of Object.entries(ce)) if (k[0] !== '_') I18N.en[k] = v; for (const [k, v] of Object.entries(cl)) if (k[0] !== '_') I18N.dict[k] = v; }
   const dir = I18N.dict._dir || 'ltr'; document.documentElement.lang = lang; document.documentElement.dir = dir; document.documentElement.dataset.dir = dir;
   applyI18n(document); document.title = t('app.title'); catxNames();
-  const science = document.getElementById('scienceEntry');
-  if (science) science.href = '../research/index.html?lang=' + (lang.startsWith('zh') ? 'zh' : 'en');
 }
 function applyI18n(root) {
   for (const el of $$('[data-i18n]', root)) el.textContent = t(el.dataset.i18n);
@@ -7911,11 +7909,6 @@ function labRender() {
   const zf = /^zh/.test(I18N.lang), pz = T.zh.map(p => `<p>${esc(labZh(p))}</p>`).join(''), pe = T.en.map(p => `<p>${esc(p)}</p>`).join('');
   el.innerHTML = `<header><h3>${zf ? esc(labZh('飛行實驗室')) + ' · Flight Lab' : 'Flight Lab · ' + esc(labZh('飛行實驗室'))}</h3><button class="btn sm" data-x="close" aria-label="close">×</button></header>
     <div class="seg" id="labTabs">${LAB_TABS.map(([k, z, e]) => `<button data-tab="${k}" aria-pressed="${k === tb}">${esc(labZh(z))} <small>${e}</small></button>`).join('')}</div>
-    <div class="row">
-      <a class="btn sm" href="../research/index.html?lab=${tb === 'batt' || tb === 'endu' ? 'energy' : 'control'}&amp;lang=${zf ? 'zh' : 'en'}" target="_blank" rel="noopener">${zf ? esc(labZh('進階參數比較')) : 'Compare parameters'} ↗</a>
-      <a class="btn sm" href="../research/index.html?lab=explore&amp;lang=${zf ? 'zh' : 'en'}" target="_blank" rel="noopener">${zf ? esc(labZh('航測與蒙地卡羅續航分析')) : 'Survey and Monte Carlo study'} ↗</a>
-      <small class="mut">${zf ? esc(labZh('研究室採用獨立的模型與參數。')) : 'The research lab uses independent models and settings.'}</small>
-    </div>
     <div class="ltxt">${zf ? pz + `<div class="len">${pe}</div>` : pe + `<div class="len">${pz}</div>`}${T.fx.map(x => `<code>${esc(x)}</code>`).join('')}</div>
     <div class="row"><button class="btn sm" data-say="zh">▶ ${esc(labZh('中文口白'))}</button><button class="btn sm" data-say="en">▶ English narration</button><button class="btn sm" data-say="stop">■</button>
       <button class="btn sm" data-x="fly" aria-pressed="${LAB.fly}">${esc(labZh('套用到飛行'))} · Apply to flight</button></div>
