@@ -288,7 +288,9 @@ data/tours/i18n/ko/unesco-672.json
 data/tours/i18n/ko/unesco-75.json
 data/tours/index.json
 data/tours/jp-x-fujisan.json
+data/tours/jp-x-kamikochi-hotaka.json
 data/tours/kr-x-hallasan.json
+data/tours/kr-x-seoraksan.json
 data/tours/listing-asia-new-bay.json
 data/tours/listing-buwanrer6.json
 data/tours/listing-dazhi.json
@@ -334,6 +336,8 @@ data/tours/tw-x-cijin.json
 data/tours/tw-x-dagangshan.json
 data/tours/tw-x-daliao.json
 data/tours/tw-x-dalongtian-park.json
+data/tours/tw-x-dapeng-bay.json
+data/tours/tw-x-dashu.json
 data/tours/tw-x-eighteen-arhats.json
 data/tours/tw-x-fengshan-oldcity.json
 data/tours/tw-x-gangshan.json
@@ -343,6 +347,7 @@ data/tours/tw-x-guanyin-dashe.json
 data/tours/tw-x-guoling-park.json
 data/tours/tw-x-harbour-tunnel.json
 data/tours/tw-x-hehuan-peaks.json
+data/tours/tw-x-hengchun.json
 data/tours/tw-x-hunei.json
 data/tours/tw-x-jiaming-lake.json
 data/tours/tw-x-jiaxian.json
@@ -353,6 +358,7 @@ data/tours/tw-x-kenting-eluanbi.json
 data/tours/tw-x-kenting-national-park.json
 data/tours/tw-x-kinmen.json
 data/tours/tw-x-lianchitan-zuoying.json
+data/tours/tw-x-liding-penji.json
 data/tours/tw-x-lilongshan.json
 data/tours/tw-x-lingya.json
 data/tours/tw-x-linyuan.json
@@ -366,6 +372,7 @@ data/tours/tw-x-moon-world.json
 data/tours/tw-x-mudan-reservoir.json
 data/tours/tw-x-namasia.json
 data/tours/tw-x-nanheng-taoyuan.json
+data/tours/tw-x-nanhu-mountain.json
 data/tours/tw-x-nanhua-dam.json
 data/tours/tw-x-niaosong.json
 data/tours/tw-x-old-iron-bridge.json
@@ -376,6 +383,7 @@ data/tours/tw-x-qianzhen.json
 data/tours/tw-x-qiaotou-sugar.json
 data/tours/tw-x-qieding-wetland.json
 data/tours/tw-x-qiling-traverse.json
+data/tours/tw-x-qishan.json
 data/tours/tw-x-qiwei.json
 data/tours/tw-x-renwu.json
 data/tours/tw-x-shanlin.json
@@ -383,7 +391,9 @@ data/tours/tw-x-shoushan.json
 data/tours/tw-x-sizihwan-hamasen.json
 data/tours/tw-x-south-link-rail.json
 data/tours/tw-x-suantou-eco-park.json
+data/tours/tw-x-suantou.json
 data/tours/tw-x-sun-moon-lake.json
+data/tours/tw-x-taroko-qingshui.json
 data/tours/tw-x-tengzhi.json
 data/tours/tw-x-wushantou-dam.json
 data/tours/tw-x-wutai.json
